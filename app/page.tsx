@@ -246,10 +246,10 @@ export default function Home() {
                           sceneId={step.scene.id}
                           subStep={
                             activeStep.sceneIndex === step.sceneIndex
-                              ? activeStep.subStep
-                              : 0
+                              ? Math.max(activeStep.subStep, 1)
+                              : 1
                           }
-                          width={width}
+                          width={width - 32}
                           height={Math.min(height * 0.5, 400)}
                         />
                       </div>
