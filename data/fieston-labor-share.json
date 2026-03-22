@@ -1,0 +1,18 @@
+[
+  {"sector":"Total privado","codigo":0,"PS":0.28,"informal":0.56,"pob_ocup":50000000},
+  {"sector":"Primario","codigo":11,"PS":0.08,"informal":0.82,"pob_ocup":6800000},
+  {"sector":"Minería","codigo":212,"PS":0.15,"informal":0.12,"pob_ocup":370000},
+  {"sector":"Construcción","codigo":23,"PS":0.31,"informal":0.72,"pob_ocup":4200000},
+  {"sector":"Manufactura","codigo":31,"PS":0.22,"informal":0.38,"pob_ocup":8500000},
+  {"sector":"Comercio","codigo":43,"PS":0.24,"informal":0.62,"pob_ocup":10200000},
+  {"sector":"Transporte","codigo":48,"PS":0.35,"informal":0.55,"pob_ocup":2700000},
+  {"sector":"Medios masivos","codigo":51,"PS":0.37,"informal":0.22,"pob_ocup":420000},
+  {"sector":"Servicios financieros","codigo":52,"PS":0.31,"informal":0.10,"pob_ocup":680000},
+  {"sector":"Servicios profesionales","codigo":54,"PS":0.42,"informal":0.35,"pob_ocup":1500000},
+  {"sector":"Apoyo a negocios","codigo":56,"PS":0.55,"informal":0.42,"pob_ocup":2200000},
+  {"sector":"Educación","codigo":61,"PS":0.72,"informal":0.18,"pob_ocup":2800000},
+  {"sector":"Salud","codigo":62,"PS":0.45,"informal":0.28,"pob_ocup":1600000},
+  {"sector":"Cultura","codigo":71,"PS":0.38,"informal":0.55,"pob_ocup":450000},
+  {"sector":"Alojamiento temporal","codigo":72,"PS":0.30,"informal":0.68,"pob_ocup":3800000},
+  {"sector":"Otros servicios","codigo":81,"PS":0.25,"informal":0.75,"pob_ocup":5000000}
+]

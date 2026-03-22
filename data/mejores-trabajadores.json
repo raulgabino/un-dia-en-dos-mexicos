@@ -1,0 +1,862 @@
+[
+  {
+    "sector": "3111  Elaboración de alimentos para animales",
+    "prod2005": 93.0,
+    "prod2019": 77.8,
+    "cost2005": 119.1,
+    "cost2019": 145.8,
+    "personal": 18061,
+    "cambioProd": -15.2,
+    "cambioCost": 26.7
+  },
+  {
+    "sector": "3112  Molienda de granos y de semillas y obtención de aceites y grasas",
+    "prod2005": 102.8,
+    "prod2019": 104.0,
+    "cost2005": 117.7,
+    "cost2019": 113.3,
+    "personal": 29789,
+    "cambioProd": 1.2,
+    "cambioCost": -4.4
+  },
+  {
+    "sector": "3113  Elaboración de azúcares, chocolates, dulces y similares",
+    "prod2005": 71.8,
+    "prod2019": 93.5,
+    "cost2005": 136.5,
+    "cost2019": 117.1,
+    "personal": 78434,
+    "cambioProd": 21.7,
+    "cambioCost": -19.4
+  },
+  {
+    "sector": "3114  Conservación de frutas, verduras, guisos y otros alimentos preparados",
+    "prod2005": 100.1,
+    "prod2019": 109.1,
+    "cost2005": 107.3,
+    "cost2019": 100.4,
+    "personal": 58159,
+    "cambioProd": 9.0,
+    "cambioCost": -6.9
+  },
+  {
+    "sector": "3115  Elaboración de productos lácteos",
+    "prod2005": 81.9,
+    "prod2019": 77.6,
+    "cost2005": 133.3,
+    "cost2019": 152.6,
+    "personal": 63910,
+    "cambioProd": -4.3,
+    "cambioCost": 19.3
+  },
+  {
+    "sector": "3116  Matanza, empacado y procesamiento de carne de ganado, aves y otros animales comestibles",
+    "prod2005": 101.3,
+    "prod2019": 104.5,
+    "cost2005": 95.9,
+    "cost2019": 102.4,
+    "personal": 66177,
+    "cambioProd": 3.2,
+    "cambioCost": 6.5
+  },
+  {
+    "sector": "3117  Preparación y envasado de pescados y mariscos",
+    "prod2005": 64.5,
+    "prod2019": 104.1,
+    "cost2005": 124.8,
+    "cost2019": 104.0,
+    "personal": 9211,
+    "cambioProd": 39.6,
+    "cambioCost": -20.8
+  },
+  {
+    "sector": "3118  Elaboración de productos de panadería y tortillas",
+    "prod2005": 98.8,
+    "prod2019": 120.6,
+    "cost2005": 118.4,
+    "cost2019": 97.7,
+    "personal": 258389,
+    "cambioProd": 21.8,
+    "cambioCost": -20.7
+  },
+  {
+    "sector": "3119  Otras industrias alimentarias",
+    "prod2005": 92.6,
+    "prod2019": 145.3,
+    "cost2005": 119.1,
+    "cost2019": 71.6,
+    "personal": 58204,
+    "cambioProd": 52.7,
+    "cambioCost": -47.5
+  },
+  {
+    "sector": "3121  Industria de las bebidas",
+    "prod2005": 76.3,
+    "prod2019": 112.7,
+    "cost2005": 155.7,
+    "cost2019": 103.1,
+    "personal": 105925,
+    "cambioProd": 36.4,
+    "cambioCost": -52.6
+  },
+  {
+    "sector": "3122  Industria del tabaco",
+    "prod2005": 89.2,
+    "prod2019": 93.1,
+    "cost2005": 111.0,
+    "cost2019": 126.6,
+    "personal": 1924,
+    "cambioProd": 3.9,
+    "cambioCost": 15.6
+  },
+  {
+    "sector": "3131  Preparación e hilado de fibras textiles, y fabricación de hilos",
+    "prod2005": 95.0,
+    "prod2019": 119.2,
+    "cost2005": 122.0,
+    "cost2019": 87.8,
+    "personal": 13080,
+    "cambioProd": 24.2,
+    "cambioCost": -34.2
+  },
+  {
+    "sector": "3132  Fabricación de telas",
+    "prod2005": 122.1,
+    "prod2019": 109.2,
+    "cost2005": 107.3,
+    "cost2019": 111.7,
+    "personal": 41569,
+    "cambioProd": -12.9,
+    "cambioCost": 4.4
+  },
+  {
+    "sector": "3133  Acabado de productos textiles y fabricación de telas recubiertas",
+    "prod2005": 128.7,
+    "prod2019": 105.9,
+    "cost2005": 83.2,
+    "cost2019": 110.6,
+    "personal": 18250,
+    "cambioProd": -22.8,
+    "cambioCost": 27.4
+  },
+  {
+    "sector": "3141  Confección de alfombras, blancos y similares",
+    "prod2005": 94.5,
+    "prod2019": 141.6,
+    "cost2005": 103.6,
+    "cost2019": 82.1,
+    "personal": 16596,
+    "cambioProd": 47.1,
+    "cambioCost": -21.5
+  },
+  {
+    "sector": "3149  Fabricación de otros productos textiles, excepto prendas de vestir",
+    "prod2005": 94.7,
+    "prod2019": 118.0,
+    "cost2005": 108.6,
+    "cost2019": 100.8,
+    "personal": 26737,
+    "cambioProd": 23.3,
+    "cambioCost": -7.8
+  },
+  {
+    "sector": "3151  Fabricación de prendas de vestir de tejido de punto",
+    "prod2005": 81.2,
+    "prod2019": 105.8,
+    "cost2005": 134.0,
+    "cost2019": 93.5,
+    "personal": 20976,
+    "cambioProd": 24.6,
+    "cambioCost": -40.5
+  },
+  {
+    "sector": "3152  Confección de prendas de vestir",
+    "prod2005": 105.4,
+    "prod2019": 108.3,
+    "cost2005": 103.6,
+    "cost2019": 135.4,
+    "personal": 218080,
+    "cambioProd": 2.9,
+    "cambioCost": 31.8
+  },
+  {
+    "sector": "3159  Confección de accesorios de vestir y otras prendas de vestir no clasificados en otra parte",
+    "prod2005": 225.7,
+    "prod2019": 114.4,
+    "cost2005": 46.1,
+    "cost2019": 103.1,
+    "personal": 4855,
+    "cambioProd": -111.3,
+    "cambioCost": 57.0
+  },
+  {
+    "sector": "3161  Curtido y acabado de cuero y piel",
+    "prod2005": 123.5,
+    "prod2019": 129.5,
+    "cost2005": 79.7,
+    "cost2019": 87.6,
+    "personal": 17850,
+    "cambioProd": 6.0,
+    "cambioCost": 7.9
+  },
+  {
+    "sector": "3162  Fabricación de calzado",
+    "prod2005": 88.1,
+    "prod2019": 105.2,
+    "cost2005": 127.4,
+    "cost2019": 113.6,
+    "personal": 108835,
+    "cambioProd": 17.1,
+    "cambioCost": -13.8
+  },
+  {
+    "sector": "3169  Fabricación de otros productos de cuero, piel y materiales sucedáneos",
+    "prod2005": 179.5,
+    "prod2019": 111.6,
+    "cost2005": 57.2,
+    "cost2019": 123.7,
+    "personal": 9504,
+    "cambioProd": -67.9,
+    "cambioCost": 66.5
+  },
+  {
+    "sector": "3211  Aserrado y conservación de la madera",
+    "prod2005": 62.2,
+    "prod2019": 112.9,
+    "cost2005": 160.3,
+    "cost2019": 108.6,
+    "personal": 8813,
+    "cambioProd": 50.7,
+    "cambioCost": -51.7
+  },
+  {
+    "sector": "3212  Fabricación de laminados y aglutinados de madera",
+    "prod2005": 91.5,
+    "prod2019": 94.1,
+    "cost2005": 93.4,
+    "cost2019": 102.6,
+    "personal": 3832,
+    "cambioProd": 2.6,
+    "cambioCost": 9.2
+  },
+  {
+    "sector": "3219  Fabricación de otros productos de madera",
+    "prod2005": 116.8,
+    "prod2019": 110.2,
+    "cost2005": 98.8,
+    "cost2019": 107.7,
+    "personal": 43674,
+    "cambioProd": -6.6,
+    "cambioCost": 8.9
+  },
+  {
+    "sector": "3221  Fabricación de pulpa, papel y cartón",
+    "prod2005": 97.4,
+    "prod2019": 111.4,
+    "cost2005": 111.7,
+    "cost2019": 98.5,
+    "personal": 19127,
+    "cambioProd": 14.0,
+    "cambioCost": -13.2
+  },
+  {
+    "sector": "3222  Fabricación de productos de cartón y papel",
+    "prod2005": 83.0,
+    "prod2019": 111.4,
+    "cost2005": 133.0,
+    "cost2019": 98.5,
+    "personal": 87978,
+    "cambioProd": 28.4,
+    "cambioCost": -34.5
+  },
+  {
+    "sector": "3231  Impresión e industrias conexas",
+    "prod2005": 80.4,
+    "prod2019": 57.8,
+    "cost2005": 137.3,
+    "cost2019": 177.7,
+    "personal": 87710,
+    "cambioProd": -22.6,
+    "cambioCost": 40.4
+  },
+  {
+    "sector": "3241  Fabricación de productos derivados del petróleo y del carbón",
+    "prod2005": 116.0,
+    "prod2019": 57.8,
+    "cost2005": 104.2,
+    "cost2019": 177.7,
+    "personal": 28230,
+    "cambioProd": -58.2,
+    "cambioCost": 73.5
+  },
+  {
+    "sector": "3251  Fabricación de productos químicos básicos",
+    "prod2005": 109.6,
+    "prod2019": 89.6,
+    "cost2005": 95.3,
+    "cost2019": 97.1,
+    "personal": 30815,
+    "cambioProd": -20.0,
+    "cambioCost": 1.8
+  },
+  {
+    "sector": "3252  Fabricación de resinas y hules sintéticos, y fibras químicas",
+    "prod2005": 89.0,
+    "prod2019": 99.4,
+    "cost2005": 141.6,
+    "cost2019": 122.0,
+    "personal": 8978,
+    "cambioProd": 10.4,
+    "cambioCost": -19.6
+  },
+  {
+    "sector": "3253  Fabricación de fertilizantes, pesticidas y otros agroquímicos",
+    "prod2005": 64.8,
+    "prod2019": 85.8,
+    "cost2005": 188.4,
+    "cost2019": 148.4,
+    "personal": 9221,
+    "cambioProd": 21.0,
+    "cambioCost": -40.0
+  },
+  {
+    "sector": "3254  Fabricación de productos farmacéuticos",
+    "prod2005": 107.7,
+    "prod2019": 110.3,
+    "cost2005": 122.2,
+    "cost2019": 91.4,
+    "personal": 64236,
+    "cambioProd": 2.6,
+    "cambioCost": -30.8
+  },
+  {
+    "sector": "3255  Fabricación de pinturas, recubrimientos y adhesivos",
+    "prod2005": 92.9,
+    "prod2019": 103.4,
+    "cost2005": 111.9,
+    "cost2019": 104.9,
+    "personal": 16195,
+    "cambioProd": 10.5,
+    "cambioCost": -7.0
+  },
+  {
+    "sector": "3256  Fabricación de jabones, limpiadores y preparaciones de tocador",
+    "prod2005": 81.8,
+    "prod2019": 97.7,
+    "cost2005": 144.9,
+    "cost2019": 105.9,
+    "personal": 43844,
+    "cambioProd": 15.9,
+    "cambioCost": -39.0
+  },
+  {
+    "sector": "3259  Fabricación de otros productos químicos",
+    "prod2005": 141.8,
+    "prod2019": 105.0,
+    "cost2005": 126.4,
+    "cost2019": 117.1,
+    "personal": 20207,
+    "cambioProd": -36.8,
+    "cambioCost": -9.3
+  },
+  {
+    "sector": "3261  Fabricación de productos de plástico",
+    "prod2005": 96.9,
+    "prod2019": 98.1,
+    "cost2005": 108.8,
+    "cost2019": 125.1,
+    "personal": 225122,
+    "cambioProd": 1.2,
+    "cambioCost": 16.3
+  },
+  {
+    "sector": "3262  Fabricación de productos de hule",
+    "prod2005": 91.2,
+    "prod2019": 82.7,
+    "cost2005": 113.8,
+    "cost2019": 138.2,
+    "personal": 46079,
+    "cambioProd": -8.5,
+    "cambioCost": 24.4
+  },
+  {
+    "sector": "3271  Fabricación de productos a base de arcillas y minerales refractarios",
+    "prod2005": 91.7,
+    "prod2019": 107.2,
+    "cost2005": 109.4,
+    "cost2019": 104.6,
+    "personal": 42555,
+    "cambioProd": 15.5,
+    "cambioCost": -4.8
+  },
+  {
+    "sector": "3272  Fabricación de vidrio y productos de vidrio",
+    "prod2005": 95.3,
+    "prod2019": 122.2,
+    "cost2005": 121.1,
+    "cost2019": 95.4,
+    "personal": 33395,
+    "cambioProd": 26.9,
+    "cambioCost": -25.7
+  },
+  {
+    "sector": "3273  Fabricación de cemento y productos de concreto",
+    "prod2005": 98.5,
+    "prod2019": 110.6,
+    "cost2005": 112.1,
+    "cost2019": 98.8,
+    "personal": 37461,
+    "cambioProd": 12.1,
+    "cambioCost": -13.3
+  },
+  {
+    "sector": "3274  Fabricación de cal, yeso y productos de yeso",
+    "prod2005": 72.1,
+    "prod2019": 105.1,
+    "cost2005": 127.9,
+    "cost2019": 110.9,
+    "personal": 5488,
+    "cambioProd": 33.0,
+    "cambioCost": -17.0
+  },
+  {
+    "sector": "3279  Fabricación de otros productos a base de minerales no metálicos",
+    "prod2005": 87.2,
+    "prod2019": 122.5,
+    "cost2005": 97.0,
+    "cost2019": 111.3,
+    "personal": 16470,
+    "cambioProd": 35.3,
+    "cambioCost": 14.3
+  },
+  {
+    "sector": "3311  Industria básica del hierro y del acero",
+    "prod2005": 106.4,
+    "prod2019": 84.4,
+    "cost2005": 84.9,
+    "cost2019": 109.6,
+    "personal": 14263,
+    "cambioProd": -22.0,
+    "cambioCost": 24.7
+  },
+  {
+    "sector": "3312  Fabricación de productos de hierro y acero",
+    "prod2005": 93.9,
+    "prod2019": 87.6,
+    "cost2005": 108.3,
+    "cost2019": 136.1,
+    "personal": 30706,
+    "cambioProd": -6.3,
+    "cambioCost": 27.8
+  },
+  {
+    "sector": "3313  Industria básica del aluminio",
+    "prod2005": 90.8,
+    "prod2019": 86.0,
+    "cost2005": 124.4,
+    "cost2019": 119.7,
+    "personal": 11767,
+    "cambioProd": -4.8,
+    "cambioCost": -4.7
+  },
+  {
+    "sector": "3314  Industrias de metales no ferrosos, excepto aluminio",
+    "prod2005": 147.6,
+    "prod2019": 103.3,
+    "cost2005": 66.5,
+    "cost2019": 133.3,
+    "personal": 7578,
+    "cambioProd": -44.3,
+    "cambioCost": 66.8
+  },
+  {
+    "sector": "3315  Moldeo por fundición de piezas metálicas",
+    "prod2005": 94.4,
+    "prod2019": 91.7,
+    "cost2005": 98.4,
+    "cost2019": 139.9,
+    "personal": 21913,
+    "cambioProd": -2.7,
+    "cambioCost": 41.5
+  },
+  {
+    "sector": "3321  Fabricación de productos metálicos forjados y troquelados",
+    "prod2005": 112.6,
+    "prod2019": 79.3,
+    "cost2005": 98.4,
+    "cost2019": 153.5,
+    "personal": 16371,
+    "cambioProd": -33.3,
+    "cambioCost": 55.1
+  },
+  {
+    "sector": "3322  Fabricación de herramientas de mano sin motor y utensilios de cocina metálicos",
+    "prod2005": 150.2,
+    "prod2019": 50.9,
+    "cost2005": 70.4,
+    "cost2019": 241.5,
+    "personal": 7031,
+    "cambioProd": -99.3,
+    "cambioCost": 171.1
+  },
+  {
+    "sector": "3323  Fabricación de estructuras metálicas y productos de herrería",
+    "prod2005": 51.4,
+    "prod2019": 118.7,
+    "cost2005": 251.2,
+    "cost2019": 102.8,
+    "personal": 88380,
+    "cambioProd": 67.3,
+    "cambioCost": -148.4
+  },
+  {
+    "sector": "3324  Fabricación de calderas, tanques y envases metálicos",
+    "prod2005": 87.0,
+    "prod2019": 92.2,
+    "cost2005": 104.0,
+    "cost2019": 114.6,
+    "personal": 18252,
+    "cambioProd": 5.2,
+    "cambioCost": 10.6
+  },
+  {
+    "sector": "3325  Fabricación de herrajes y cerraduras",
+    "prod2005": 75.9,
+    "prod2019": 104.2,
+    "cost2005": 116.6,
+    "cost2019": 107.7,
+    "personal": 16261,
+    "cambioProd": 28.3,
+    "cambioCost": -8.9
+  },
+  {
+    "sector": "3326  Fabricación de alambre, productos de alambre y resortes",
+    "prod2005": 97.3,
+    "prod2019": 75.5,
+    "cost2005": 103.6,
+    "cost2019": 146.9,
+    "personal": 13952,
+    "cambioProd": -21.8,
+    "cambioCost": 43.3
+  },
+  {
+    "sector": "3327  Maquinado de piezas metálicas y fabricación de tornillos",
+    "prod2005": 87.4,
+    "prod2019": 121.9,
+    "cost2005": 106.6,
+    "cost2019": 109.4,
+    "personal": 57520,
+    "cambioProd": 34.5,
+    "cambioCost": 2.8
+  },
+  {
+    "sector": "3328  Recubrimientos y terminados metálicos",
+    "prod2005": 84.4,
+    "prod2019": 117.9,
+    "cost2005": 144.5,
+    "cost2019": 119.3,
+    "personal": 23222,
+    "cambioProd": 33.5,
+    "cambioCost": -25.2
+  },
+  {
+    "sector": "3329  Fabricación de otros productos metálicos",
+    "prod2005": 92.4,
+    "prod2019": 101.8,
+    "cost2005": 105.7,
+    "cost2019": 118.1,
+    "personal": 56111,
+    "cambioProd": 9.4,
+    "cambioCost": 12.4
+  },
+  {
+    "sector": "3331  Fabricación de maquinaria y equipo agropecuario, para la construcción y para la industria extractiva",
+    "prod2005": 117.1,
+    "prod2019": 92.8,
+    "cost2005": 108.5,
+    "cost2019": 119.3,
+    "personal": 25859,
+    "cambioProd": -24.3,
+    "cambioCost": 10.8
+  },
+  {
+    "sector": "3332  Fabricación de maquinaria y equipo para las industrias manufactureras, excepto la metalmecánica",
+    "prod2005": 163.4,
+    "prod2019": 105.2,
+    "cost2005": 52.9,
+    "cost2019": 112.8,
+    "personal": 11123,
+    "cambioProd": -58.2,
+    "cambioCost": 59.9
+  },
+  {
+    "sector": "3333  Fabricación de maquinaria y equipo para el comercio y los servicios",
+    "prod2005": 65.2,
+    "prod2019": 149.9,
+    "cost2005": 138.3,
+    "cost2019": 77.1,
+    "personal": 7379,
+    "cambioProd": 84.7,
+    "cambioCost": -61.2
+  },
+  {
+    "sector": "3334  Fabricación de equipo de aire acondicionado, calefacción, y de refrigeración industrial y comercial",
+    "prod2005": 81.9,
+    "prod2019": 109.6,
+    "cost2005": 132.1,
+    "cost2019": 109.6,
+    "personal": 35595,
+    "cambioProd": 27.7,
+    "cambioCost": -22.5
+  },
+  {
+    "sector": "3335  Fabricación de maquinaria y equipo para la industria metalmecánica",
+    "prod2005": 139.2,
+    "prod2019": 113.2,
+    "cost2005": 76.4,
+    "cost2019": 99.1,
+    "personal": 6807,
+    "cambioProd": -26.0,
+    "cambioCost": 22.7
+  },
+  {
+    "sector": "3336  Fabricación de motores de combustión interna, turbinas y transmisiones",
+    "prod2005": 40.8,
+    "prod2019": 73.5,
+    "cost2005": 290.4,
+    "cost2019": 162.7,
+    "personal": 20277,
+    "cambioProd": 32.7,
+    "cambioCost": -127.7
+  },
+  {
+    "sector": "3339  Fabricación de otra maquinaria y equipo para la industria en general",
+    "prod2005": 113.4,
+    "prod2019": 95.7,
+    "cost2005": 85.0,
+    "cost2019": 115.9,
+    "personal": 44553,
+    "cambioProd": -17.7,
+    "cambioCost": 30.9
+  },
+  {
+    "sector": "3341  Fabricación de computadoras y equipo periférico",
+    "prod2005": 58.7,
+    "prod2019": 111.9,
+    "cost2005": 145.1,
+    "cost2019": 100.1,
+    "personal": 31185,
+    "cambioProd": 53.2,
+    "cambioCost": -45.0
+  },
+  {
+    "sector": "3342  Fabricación de equipo de comunicación",
+    "prod2005": 86.5,
+    "prod2019": 90.5,
+    "cost2005": 123.5,
+    "cost2019": 122.5,
+    "personal": 48926,
+    "cambioProd": 4.0,
+    "cambioCost": -1.0
+  },
+  {
+    "sector": "3343  Fabricación de equipo de audio y de video",
+    "prod2005": 81.2,
+    "prod2019": 134.2,
+    "cost2005": 117.0,
+    "cost2019": 91.8,
+    "personal": 52842,
+    "cambioProd": 53.0,
+    "cambioCost": -25.2
+  },
+  {
+    "sector": "3344  Fabricación de componentes electrónicos",
+    "prod2005": 179.7,
+    "prod2019": 105.1,
+    "cost2005": 62.8,
+    "cost2019": 132.9,
+    "personal": 174718,
+    "cambioProd": -74.6,
+    "cambioCost": 70.1
+  },
+  {
+    "sector": "3345  Fabricación de instrumentos de medición, control, navegación, y equipo médico electrónico",
+    "prod2005": 86.9,
+    "prod2019": 93.2,
+    "cost2005": 91.3,
+    "cost2019": 127.6,
+    "personal": 17324,
+    "cambioProd": 6.3,
+    "cambioCost": 36.3
+  },
+  {
+    "sector": "3346  Fabricación y reproducción de medios magnéticos y ópticos",
+    "prod2005": 127.2,
+    "prod2019": 118.8,
+    "cost2005": 86.6,
+    "cost2019": 87.2,
+    "personal": 4716,
+    "cambioProd": -8.4,
+    "cambioCost": 0.6
+  },
+  {
+    "sector": "3351  Fabricación de accesorios de iluminación",
+    "prod2005": 110.3,
+    "prod2019": 97.1,
+    "cost2005": 89.5,
+    "cost2019": 114.0,
+    "personal": 18181,
+    "cambioProd": -13.2,
+    "cambioCost": 24.5
+  },
+  {
+    "sector": "3352  Fabricación de aparatos eléctricos de uso doméstico",
+    "prod2005": 104.4,
+    "prod2019": 114.9,
+    "cost2005": 99.4,
+    "cost2019": 101.7,
+    "personal": 37084,
+    "cambioProd": 10.5,
+    "cambioCost": 2.3
+  },
+  {
+    "sector": "3353  Fabricación de equipo de generación y distribución de energía eléctrica",
+    "prod2005": 105.1,
+    "prod2019": 113.9,
+    "cost2005": 95.7,
+    "cost2019": 101.0,
+    "personal": 59858,
+    "cambioProd": 8.8,
+    "cambioCost": 5.3
+  },
+  {
+    "sector": "3359  Fabricación de otros equipos y accesorios eléctricos",
+    "prod2005": 105.9,
+    "prod2019": 100.7,
+    "cost2005": 90.7,
+    "cost2019": 111.6,
+    "personal": 67162,
+    "cambioProd": -5.2,
+    "cambioCost": 20.9
+  },
+  {
+    "sector": "3361  Fabricación de automóviles y camiones",
+    "prod2005": 95.1,
+    "prod2019": 83.2,
+    "cost2005": 110.7,
+    "cost2019": 132.3,
+    "personal": 86178,
+    "cambioProd": -11.9,
+    "cambioCost": 21.6
+  },
+  {
+    "sector": "3362  Fabricación de carrocerías y remolques",
+    "prod2005": 132.9,
+    "prod2019": 144.4,
+    "cost2005": 80.5,
+    "cost2019": 91.2,
+    "personal": 24520,
+    "cambioProd": 11.5,
+    "cambioCost": 10.7
+  },
+  {
+    "sector": "3363  Fabricación de partes para vehículos automotores",
+    "prod2005": 100.6,
+    "prod2019": 91.8,
+    "cost2005": 107.3,
+    "cost2019": 128.6,
+    "personal": 842951,
+    "cambioProd": -8.8,
+    "cambioCost": 21.3
+  },
+  {
+    "sector": "3364  Fabricación de equipo aeroespacial",
+    "prod2005": 200.0,
+    "prod2019": 131.9,
+    "cost2005": 49.1,
+    "cost2019": 91.5,
+    "personal": 32033,
+    "cambioProd": -68.1,
+    "cambioCost": 42.4
+  },
+  {
+    "sector": "3365  Fabricación de equipo ferroviario",
+    "prod2005": 1065.8,
+    "prod2019": 123.3,
+    "cost2005": 17.4,
+    "cost2019": 105.8,
+    "personal": 14254,
+    "cambioProd": -942.5,
+    "cambioCost": 88.4
+  },
+  {
+    "sector": "3366  Fabricación de embarcaciones",
+    "prod2005": 57.1,
+    "prod2019": 136.8,
+    "cost2005": 156.9,
+    "cost2019": 103.1,
+    "personal": 6808,
+    "cambioProd": 79.7,
+    "cambioCost": -53.8
+  },
+  {
+    "sector": "3369  Fabricación de otro equipo de transporte",
+    "prod2005": 95.5,
+    "prod2019": 158.2,
+    "cost2005": 94.5,
+    "cost2019": 79.4,
+    "personal": 8155,
+    "cambioProd": 62.7,
+    "cambioCost": -15.1
+  },
+  {
+    "sector": "3371  Fabricación de muebles, excepto de oficina y estantería",
+    "prod2005": 84.2,
+    "prod2019": 115.4,
+    "cost2005": 134.4,
+    "cost2019": 111.3,
+    "personal": 86314,
+    "cambioProd": 31.2,
+    "cambioCost": -23.1
+  },
+  {
+    "sector": "3372  Fabricación de muebles de oficina y estantería",
+    "prod2005": 78.1,
+    "prod2019": 103.4,
+    "cost2005": 126.1,
+    "cost2019": 113.9,
+    "personal": 25204,
+    "cambioProd": 25.3,
+    "cambioCost": -12.2
+  },
+  {
+    "sector": "3379  Fabricación de colchones, persianas y cortineros",
+    "prod2005": 88.7,
+    "prod2019": 86.9,
+    "cost2005": 114.9,
+    "cost2019": 123.8,
+    "personal": 20456,
+    "cambioProd": -1.8,
+    "cambioCost": 8.9
+  },
+  {
+    "sector": "3391  Fabricación de equipo no electrónico y material desechable de uso médico, dental y para laboratorio, y artículos oftálmicos",
+    "prod2005": 128.5,
+    "prod2019": 122.6,
+    "cost2005": 82.3,
+    "cost2019": 106.1,
+    "personal": 161285,
+    "cambioProd": -5.9,
+    "cambioCost": 23.8
+  },
+  {
+    "sector": "3399  Otras industrias manufactureras",
+    "prod2005": 72.3,
+    "prod2019": 109.0,
+    "cost2005": 135.3,
+    "cost2019": 120.2,
+    "personal": 80954,
+    "cambioProd": 36.7,
+    "cambioCost": -15.1
+  }
+]

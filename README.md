@@ -1,36 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Un Dia en Dos Mexicos
 
-## Getting Started
+Una experiencia interactiva de scrollytelling que visualiza la desigualdad en Mexico a traves de los datos del libro *No Es Normal* de Viri Rios.
 
-First, run the development server:
+## Sobre el proyecto
+
+La app sigue un dia en la vida de dos personajes ficticios — **Sofia** (decil 1, el 10% mas pobre) y **Rodrigo** (decil 10, el 10% mas rico) — para mostrar como la desigualdad se manifiesta en cada momento cotidiano: desde el desayuno hasta la hora de dormir.
+
+Cada escena combina narrativa con visualizaciones de datos interactivas construidas con D3.js.
+
+### Escenas
+
+| Hora | Escena | Visualizacion |
+|------|--------|---------------|
+| 06:30 | Desayuno | Bar chart de sobreprecios por falta de competencia |
+| 07:30 | Camino al trabajo | Waffle chart de gasto en transporte |
+| 08:30 | Trabajo | Butterfly chart de informalidad por sector |
+| 12:00 | La jornada | Scatter plot de productividad vs salarios |
+| 14:00 | Hora de comer | Gap chart de perdida de bienestar por decil |
+| 16:00 | El banco | Dual axis time series de inclusion financiera |
+| 18:00 | La empresa | Bump chart de concentracion de mercado |
+| 21:00 | Noche | Box plot de desigualdad salarial |
+
+## Stack
+
+- **Next.js 15** con App Router
+- **D3.js** para visualizaciones
+- **Framer Motion** para animaciones
+- **react-scrollama** para scroll-driven storytelling
+- **Tailwind CSS** para estilos
+
+## Datos
+
+Los datos provienen del repositorio abierto de [No Es Normal](https://github.com/Viri-Rios/NoEsNormal) con fuentes de ENIGH, CNBV, INEGI Censos Economicos y ENOE.
+
+## Desarrollo
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abre [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Deploy
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Desplegado en [Vercel](https://vercel.com).
 
-## Learn More
+## Creditos
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Datos y analisis: **Viri Rios** — *No Es Normal*
+- Visualizacion e interactivo: Generado con [Claude Code](https://claude.ai/claude-code)

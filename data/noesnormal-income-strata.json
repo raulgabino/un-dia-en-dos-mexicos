@@ -1,0 +1,8 @@
+[
+  {"estrato":"Pobreza muy alta","codigo":1,"Q25":1200,"Q50":2100,"Q75":3200,"porcentaje":0.12,"color":"#e85d3a"},
+  {"estrato":"Pobreza alta","codigo":2,"Q25":2800,"Q50":4200,"Q75":5800,"porcentaje":0.18,"color":"#f07a5a"},
+  {"estrato":"Pobreza moderada","codigo":3,"Q25":4500,"Q50":6500,"Q75":8800,"porcentaje":0.20,"color":"#f5a080"},
+  {"estrato":"Vulnerables","codigo":4,"Q25":7200,"Q50":10500,"Q75":14500,"porcentaje":0.22,"color":"#a0a0a0"},
+  {"estrato":"Clase media","codigo":5,"Q25":13000,"Q50":20000,"Q75":30000,"porcentaje":0.20,"color":"#5a9ee8"},
+  {"estrato":"Clase alta","codigo":6,"Q25":28000,"Q50":52000,"Q75":120000,"porcentaje":0.08,"color":"#3a8ee8"}
+]

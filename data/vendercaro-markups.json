@@ -1,0 +1,10 @@
+{
+  "categories": [
+    { "id": "Verdura", "label": "Verduras", "markup": 0.3047, "icon": "🥬" },
+    { "id": "Tortillas", "label": "Tortillas", "markup": 0.2619, "icon": "🫓" },
+    { "id": "TranspTer", "label": "Transporte terrestre", "markup": 0.1454, "icon": "🚌" },
+    { "id": "PolloHuevo", "label": "Pollo y huevo", "markup": 0.1402, "icon": "🍗" },
+    { "id": "CarneDeRes", "label": "Carne de res", "markup": 0.0813, "icon": "🥩" },
+    { "id": "BebidasNoAlc", "label": "Bebidas no alcohólicas", "markup": 0.0485, "icon": "🥤" }
+  ]
+}
