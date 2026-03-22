@@ -20,7 +20,8 @@ export default function BoxPlot({ subStep, width, height }: BoxPlotProps) {
     const svg = d3.select(svgRef.current);
     svg.selectAll("*").remove();
 
-    const margin = { top: 50, right: 40, bottom: 20, left: 140 };
+    const isMobile = width < 500;
+    const margin = { top: 50, right: isMobile ? 20 : 40, bottom: 20, left: isMobile ? 90 : 140 };
     const w = width - margin.left - margin.right;
     const h = height - margin.top - margin.bottom;
 
@@ -34,9 +35,9 @@ export default function BoxPlot({ subStep, width, height }: BoxPlotProps) {
       .attr("y", 20)
       .attr("text-anchor", "middle")
       .attr("fill", COLORS.text)
-      .attr("font-size", 14)
+      .attr("font-size", isMobile ? 12 : 14)
       .attr("font-weight", 600)
-      .text("Dos pa\u00edses en uno: la brecha que nos separa");
+      .text(isMobile ? "La brecha que nos separa" : "Dos pa\u00edses en uno: la brecha que nos separa");
 
     const data = strataData;
 

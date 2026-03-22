@@ -24,7 +24,8 @@ export default function DualAxisTime({
     const svg = d3.select(svgRef.current);
     svg.selectAll("*").remove();
 
-    const margin = { top: 50, right: 60, bottom: 40, left: 70 };
+    const isMobile = width < 500;
+    const margin = { top: 50, right: isMobile ? 40 : 60, bottom: 40, left: isMobile ? 50 : 70 };
     const w = width - margin.left - margin.right;
     const h = height - margin.top - margin.bottom;
 
@@ -40,7 +41,7 @@ export default function DualAxisTime({
       .attr("y", 20)
       .attr("text-anchor", "middle")
       .attr("fill", COLORS.text)
-      .attr("font-size", 14)
+      .attr("font-size", isMobile ? 13 : 14)
       .attr("font-weight", 600)
       .text("Los bancos ganan m\u00e1s, t\u00fa no");
 

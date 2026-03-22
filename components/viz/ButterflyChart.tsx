@@ -24,10 +24,11 @@ export default function ButterflyChart({
     const svg = d3.select(svgRef.current);
     svg.selectAll("*").remove();
 
+    const isMobile = width < 500;
     const data = laborData.filter((d) => d.codigo !== 0).slice(0, 10);
-    const margin = { top: 40, right: 20, bottom: 20, left: 20 };
+    const margin = { top: 40, right: isMobile ? 10 : 20, bottom: 20, left: isMobile ? 10 : 20 };
     const centerX = width / 2;
-    const barMaxW = (width - margin.left - margin.right) / 2 - 80;
+    const barMaxW = (width - margin.left - margin.right) / 2 - (isMobile ? 60 : 80);
     const h = height - margin.top - margin.bottom;
 
     const g = svg
@@ -50,9 +51,9 @@ export default function ButterflyChart({
       .attr("y", 20)
       .attr("text-anchor", "middle")
       .attr("fill", COLORS.text)
-      .attr("font-size", 14)
+      .attr("font-size", isMobile ? 12 : 14)
       .attr("font-weight", 600)
-      .text("La mitad del pa\u00eds trabaja sin red de seguridad");
+      .text(isMobile ? "Trabajo sin red de seguridad" : "La mitad del pa\u00eds trabaja sin red de seguridad");
 
     // Column headers
     g.append("text")
@@ -60,16 +61,16 @@ export default function ButterflyChart({
       .attr("y", -8)
       .attr("text-anchor", "middle")
       .attr("fill", COLORS.d1)
-      .attr("font-size", 11)
-      .text("\u2190 Informalidad");
+      .attr("font-size", isMobile ? 9 : 11)
+      .text(isMobile ? "\u2190 Informal" : "\u2190 Informalidad");
 
     g.append("text")
       .attr("x", centerX + barMaxW / 2)
       .attr("y", -8)
       .attr("text-anchor", "middle")
       .attr("fill", COLORS.d10)
-      .attr("font-size", 11)
-      .text("Participaci\u00f3n laboral \u2192");
+      .attr("font-size", isMobile ? 9 : 11)
+      .text(isMobile ? "Particip. \u2192" : "Participaci\u00f3n laboral \u2192");
 
     const show = subStep >= 1;
 

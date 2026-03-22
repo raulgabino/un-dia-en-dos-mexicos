@@ -240,15 +240,11 @@ export default function Home() {
                     )}
 
                     {/* Mobile: inline viz on first substep */}
-                    {!isDesktop && step.subStep === 0 && (
+                    {!isDesktop && step.subStep === 0 && width > 0 && (
                       <div className="px-4 py-4 flex justify-center">
                         <Visualization
                           sceneId={step.scene.id}
-                          subStep={
-                            activeStep.sceneIndex === step.sceneIndex
-                              ? Math.max(activeStep.subStep, 1)
-                              : 1
-                          }
+                          subStep={step.scene.steps.length - 1}
                           width={width - 32}
                           height={Math.min(height * 0.5, 400)}
                         />

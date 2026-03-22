@@ -24,7 +24,8 @@ export default function ScatterPlot({
     const svg = d3.select(svgRef.current);
     svg.selectAll("*").remove();
 
-    const margin = { top: 60, right: 40, bottom: 60, left: 70 };
+    const isMobile = width < 500;
+    const margin = { top: isMobile ? 50 : 60, right: isMobile ? 30 : 40, bottom: isMobile ? 50 : 60, left: isMobile ? 50 : 70 };
     const w = width - margin.left - margin.right;
     const h = height - margin.top - margin.bottom;
 
@@ -59,17 +60,17 @@ export default function ScatterPlot({
       .attr("y", 18)
       .attr("text-anchor", "middle")
       .attr("fill", COLORS.text)
-      .attr("font-size", 15)
+      .attr("font-size", isMobile ? 12 : 15)
       .attr("font-weight", 700)
-      .text("Los trabajadores producen m\u00e1s, pero ganan menos");
+      .text(isMobile ? "Producen m\u00e1s, ganan menos" : "Los trabajadores producen m\u00e1s, pero ganan menos");
 
     svg
       .append("text")
       .attr("x", width / 2)
-      .attr("y", 38)
+      .attr("y", isMobile ? 32 : 38)
       .attr("text-anchor", "middle")
       .attr("fill", COLORS.textMuted)
-      .attr("font-size", 11)
+      .attr("font-size", isMobile ? 9 : 11)
       .text("Cada punto = un sector manufacturero (2005\u20132019)");
 
     // Axes
@@ -91,16 +92,16 @@ export default function ScatterPlot({
       .attr("text-anchor", "middle")
       .attr("fill", COLORS.textMuted)
       .attr("font-size", 11)
-      .text("Cambio en productividad (%) \u2192");
+      .text(isMobile ? "Productividad (%) \u2192" : "Cambio en productividad (%) \u2192");
 
     g.append("text")
       .attr("x", -h / 2)
-      .attr("y", -52)
+      .attr("y", isMobile ? -36 : -52)
       .attr("text-anchor", "middle")
       .attr("transform", "rotate(-90)")
       .attr("fill", COLORS.textMuted)
-      .attr("font-size", 11)
-      .text("\u2191 Cambio en salarios (%)");
+      .attr("font-size", isMobile ? 9 : 11)
+      .text(isMobile ? "\u2191 Salarios (%)" : "\u2191 Cambio en salarios (%)");
 
     // Zero lines (cross in the center)
     g.append("line")
@@ -147,41 +148,47 @@ export default function ScatterPlot({
       // Bottom-right corner label: the problem
       const brX = w - 8;
       const brY = h - 8;
+      const labelW = isMobile ? 70 : 86;
+      const labelH = isMobile ? 28 : 34;
+      const labelFont = isMobile ? 8 : 10;
+      const labelLineH = isMobile ? 12 : 14;
       g.append("rect")
-        .attr("x", brX - 82).attr("y", brY - 30)
-        .attr("width", 86).attr("height", 34).attr("rx", 4)
+        .attr("x", brX - labelW + 4).attr("y", brY - labelH + 4)
+        .attr("width", labelW).attr("height", labelH).attr("rx", 4)
         .attr("fill", "rgba(10,10,15,0.85)")
         .attr("opacity", 0)
         .transition().delay(1200).duration(600).attr("opacity", 1);
+      const brCx = brX - labelW / 2 + 4;
       const brLabel = g.append("text")
-        .attr("x", brX - 39).attr("y", brY - 15)
+        .attr("x", brCx).attr("y", brY - labelH + 12)
         .attr("text-anchor", "middle")
         .attr("fill", COLORS.d1)
-        .attr("font-size", 10)
+        .attr("font-size", labelFont)
         .attr("font-weight", 700)
         .attr("opacity", 0);
-      brLabel.append("tspan").attr("x", brX - 39).text("Producen m\u00e1s,");
-      brLabel.append("tspan").attr("x", brX - 39).attr("dy", 14).text("ganan menos \u2193");
+      brLabel.append("tspan").attr("x", brCx).text("Producen m\u00e1s,");
+      brLabel.append("tspan").attr("x", brCx).attr("dy", labelLineH).text("ganan menos \u2193");
       brLabel.transition().delay(1200).duration(600).attr("opacity", 1);
 
       // Top-right corner label: fair outcome
       const trX = w - 8;
       const trY = 8;
       g.append("rect")
-        .attr("x", trX - 82).attr("y", trY - 2)
-        .attr("width", 86).attr("height", 34).attr("rx", 4)
+        .attr("x", trX - labelW + 4).attr("y", trY - 2)
+        .attr("width", labelW).attr("height", labelH).attr("rx", 4)
         .attr("fill", "rgba(10,10,15,0.85)")
         .attr("opacity", 0)
         .transition().delay(1200).duration(600).attr("opacity", 1);
+      const trCx = trX - labelW / 2 + 4;
       const trLabel = g.append("text")
-        .attr("x", trX - 39).attr("y", trY + 13)
+        .attr("x", trCx).attr("y", trY + 10)
         .attr("text-anchor", "middle")
         .attr("fill", COLORS.d10)
-        .attr("font-size", 10)
+        .attr("font-size", labelFont)
         .attr("font-weight", 700)
         .attr("opacity", 0);
-      trLabel.append("tspan").attr("x", trX - 39).text("Producen m\u00e1s,");
-      trLabel.append("tspan").attr("x", trX - 39).attr("dy", 14).text("ganan m\u00e1s \u2191");
+      trLabel.append("tspan").attr("x", trCx).text("Producen m\u00e1s,");
+      trLabel.append("tspan").attr("x", trCx).attr("dy", labelLineH).text("ganan m\u00e1s \u2191");
       trLabel.transition().delay(1200).duration(600).attr("opacity", 1);
     }
 
@@ -228,7 +235,7 @@ export default function ScatterPlot({
         .delay(1500)
         .duration(600)
         .attr("opacity", 1)
-        .text(`${pct}% de los sectores que crecieron pagaron peor (${moreButLess}/${total})`);
+        .text(isMobile ? `${pct}% pagaron peor (${moreButLess}/${total})` : `${pct}% de los sectores que crecieron pagaron peor (${moreButLess}/${total})`);
     }
   }, [subStep, width, height]);
 

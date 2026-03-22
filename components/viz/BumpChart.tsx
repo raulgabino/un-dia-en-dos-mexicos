@@ -31,6 +31,7 @@ export default function BumpChart({ subStep, width, height }: BumpChartProps) {
     const svg = d3.select(svgRef.current);
     svg.selectAll("*").remove();
 
+    const isMobile = width < 500;
     const margin = { top: 50, right: 20, bottom: 30, left: 20 };
     const w = width - margin.left - margin.right;
     const h = height - margin.top - margin.bottom;
@@ -51,9 +52,9 @@ export default function BumpChart({ subStep, width, height }: BumpChartProps) {
       .attr("y", 20)
       .attr("text-anchor", "middle")
       .attr("fill", COLORS.text)
-      .attr("font-size", 14)
+      .attr("font-size", isMobile ? 12 : 14)
       .attr("font-weight", 600)
-      .text("Los mismos nombres dominan desde hace 45 a\u00f1os");
+      .text(isMobile ? "Mismos nombres, 45 a\u00f1os" : "Los mismos nombres dominan desde hace 45 a\u00f1os");
 
     const allYears = Array.from(
       new Set(top8.flatMap((c) => c.anios))

@@ -24,7 +24,8 @@ export default function GapChart({
     const svg = d3.select(svgRef.current);
     svg.selectAll("*").remove();
 
-    const margin = { top: 60, right: 80, bottom: 50, left: 60 };
+    const isMobile = width < 500;
+    const margin = { top: 60, right: isMobile ? 50 : 80, bottom: 50, left: isMobile ? 40 : 60 };
     const w = width - margin.left - margin.right;
     const h = height - margin.top - margin.bottom;
 
@@ -43,7 +44,7 @@ export default function GapChart({
       .attr("y", 18)
       .attr("text-anchor", "middle")
       .attr("fill", COLORS.text)
-      .attr("font-size", 15)
+      .attr("font-size", isMobile ? 13 : 15)
       .attr("font-weight", 700)
       .text("Los m\u00e1s pobres siempre pierden m\u00e1s");
 
@@ -53,8 +54,8 @@ export default function GapChart({
       .attr("y", 38)
       .attr("text-anchor", "middle")
       .attr("fill", COLORS.textMuted)
-      .attr("font-size", 11)
-      .text("P\u00e9rdida de bienestar por sobreprecios (% del ingreso)");
+      .attr("font-size", isMobile ? 9 : 11)
+      .text(isMobile ? "P\u00e9rdida por sobreprecios (% ingreso)" : "P\u00e9rdida de bienestar por sobreprecios (% del ingreso)");
 
     const x = d3
       .scaleLinear()
